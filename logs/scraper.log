@@ -17209,3 +17209,77 @@
 2026-12-23 11:16:03,672 [INFO] __main__:   川西市: 新規 0 件
 2026-12-23 11:16:03,672 [INFO] __main__:   J-Net21: 新規 0 件
 2026-12-23 11:16:03,672 [INFO] __main__: 合計新規: 0 件
+2026-12-24 11:30:17,319 [INFO] __main__: === 開始: 対象 17 件 ===
+2026-12-24 11:30:17,354 [INFO] __main__: 既存 URL 137 件を読込
+2026-12-24 11:30:17,430 [INFO] scrapers.base: [大阪府] スクレイピング開始 url=https://www.pref.osaka.lg.jp/o110010/shokosomu/shiensaku/index.html
+2026-12-24 11:30:37,270 [INFO] scrapers.base: [大阪府] 取得 9 件 (有効 9 件)
+2026-12-24 11:30:37,270 [INFO] __main__: [大阪府] 取得 9 件 / 新規 0 件
+2026-12-24 11:30:37,271 [INFO] scrapers.base: [大阪市] スクレイピング開始 url=https://www.city.osaka.lg.jp/sangyo/category/3037-1-2-1-0-0-0-0-0-0.html
+2026-12-24 11:30:43,547 [INFO] scrapers.base: [大阪市] 取得 2 件 (有効 2 件)
+2026-12-24 11:30:43,547 [INFO] __main__: [大阪市] 取得 2 件 / 新規 0 件
+2026-12-24 11:30:43,548 [INFO] scrapers.base: [堺市] スクレイピング開始 url=https://www.city.sakai.lg.jp/sangyo/shienyuushi/oshirase/SME_GB.html
+2026-12-24 11:30:45,625 [INFO] scrapers.base: [堺市] 取得 0 件 (有効 0 件)
+2026-12-24 11:30:45,625 [INFO] __main__: [堺市] 取得 0 件 / 新規 0 件
+2026-12-24 11:30:45,626 [INFO] scrapers.base: [東大阪市] スクレイピング開始 url=https://www.city.higashiosaka.lg.jp/category/19-1-0-0-0-0-0-0-0-0.html
+2026-12-24 11:31:17,053 [INFO] scrapers.base: [東大阪市] 取得 15 件 (有効 15 件)
+2026-12-24 11:31:17,054 [INFO] __main__: [東大阪市] 取得 15 件 / 新規 0 件
+2026-12-24 11:31:17,054 [INFO] scrapers.base: [吹田市] スクレイピング開始 url=https://www.city.suita.osaka.jp/sangyo/1018028/1018029/1018030/index.html
+2026-12-24 11:31:43,903 [INFO] scrapers.base: [吹田市] 取得 15 件 (有効 15 件)
+2026-12-24 11:31:43,903 [INFO] __main__: [吹田市] 取得 15 件 / 新規 0 件
+2026-12-24 11:31:43,904 [INFO] scrapers.base: [豊中市] スクレイピング開始 url=https://www.city.toyonaka.osaka.jp/machi/sangyoushinkou/hojokin/index.html
+2026-12-24 11:32:15,456 [INFO] scrapers.base: [豊中市] 取得 15 件 (有効 15 件)
+2026-12-24 11:32:15,457 [INFO] __main__: [豊中市] 取得 15 件 / 新規 0 件
+2026-12-24 11:32:15,457 [INFO] scrapers.base: [池田市] スクレイピング開始 url=https://www.city.ikeda.osaka.jp/soshiki/siminseikatsu/shoko/syogyo/jigyoshashien/index.html
+2026-12-24 11:32:18,249 [INFO] scrapers.base: [池田市] 取得 0 件 (有効 0 件)
+2026-12-24 11:32:18,249 [INFO] __main__: [池田市] 取得 0 件 / 新規 0 件
+2026-12-24 11:32:18,250 [INFO] scrapers.base: [箕面市] スクレイピング開始 url=https://www.city.minoh.lg.jp/syoukou/syoukouhojokin.html
+2026-12-24 11:32:23,198 [INFO] scrapers.base: [箕面市] 取得 2 件 (有効 2 件)
+2026-12-24 11:32:23,198 [INFO] __main__: [箕面市] 取得 2 件 / 新規 0 件
+2026-12-24 11:32:23,199 [INFO] scrapers.base: [高槻市] スクレイピング開始 url=https://www.city.takatsuki.osaka.jp/life/8/
+2026-12-24 11:32:29,174 [INFO] scrapers.base: [高槻市] 取得 2 件 (有効 2 件)
+2026-12-24 11:32:29,174 [INFO] __main__: [高槻市] 取得 2 件 / 新規 0 件
+2026-12-24 11:32:29,175 [INFO] scrapers.base: [茨木市] スクレイピング開始 url=https://www.city.ibaraki.osaka.jp/hojokin_joseikin/index.html
+2026-12-24 11:32:31,770 [INFO] scrapers.base: [茨木市] 取得 0 件 (有効 0 件)
+2026-12-24 11:32:31,770 [INFO] __main__: [茨木市] 取得 0 件 / 新規 0 件
+2026-12-24 11:32:31,771 [INFO] scrapers.base: [兵庫県] スクレイピング開始 url=https://web.pref.hyogo.lg.jp/work/cate3_332.html
+2026-12-24 11:32:36,802 [INFO] scrapers.base: [兵庫県] 取得 2 件 (有効 2 件)
+2026-12-24 11:32:36,802 [INFO] __main__: [兵庫県] 取得 2 件 / 新規 0 件
+2026-12-24 11:32:36,803 [INFO] scrapers.base: [神戸市] スクレイピング開始 url=https://www.city.kobe.lg.jp/a93457/business/sangyoshinko/shokogyo/venture/monodukuri/index.html
+2026-12-24 11:32:56,589 [INFO] scrapers.base: [神戸市] 取得 9 件 (有効 9 件)
+2026-12-24 11:32:56,589 [INFO] __main__: [神戸市] 取得 9 件 / 新規 0 件
+2026-12-24 11:32:56,590 [INFO] scrapers.base: [姫路市] スクレイピング開始 url=https://www.city.himeji.lg.jp/sangyo/category/4-2-1-2-0-0-0-0-0-0.html
+2026-12-24 11:33:07,701 [INFO] scrapers.base: [姫路市] 取得 5 件 (有効 5 件)
+2026-12-24 11:33:07,701 [INFO] __main__: [姫路市] 取得 5 件 / 新規 0 件
+2026-12-24 11:33:07,701 [INFO] scrapers.base: [尼崎市] スクレイピング開始 url=https://www.city.amagasaki.hyogo.jp/sangyo/yusi_josei/keiei_sien/index.html
+2026-12-24 11:33:11,097 [INFO] scrapers.base: [尼崎市] 取得 1 件 (有効 1 件)
+2026-12-24 11:33:11,097 [INFO] __main__: [尼崎市] 取得 1 件 / 新規 0 件
+2026-12-24 11:33:11,098 [INFO] scrapers.base: [西宮市] スクレイピング開始 url=https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/shinkisogyo/sougyou.html
+2026-12-24 11:33:20,802 [WARNING] scrapers.base: [西宮市] 詳細取得失敗 url=https://it-shien.smrj.go.jp/ err=PermissionError: robots.txt によりアクセス禁止: https://it-shien.smrj.go.jp/
+2026-12-24 11:33:25,285 [INFO] scrapers.base: [西宮市] 取得 8 件 (有効 8 件)
+2026-12-24 11:33:25,285 [INFO] __main__: [西宮市] 取得 8 件 / 新規 0 件
+2026-12-24 11:33:25,285 [INFO] scrapers.base: [川西市] スクレイピング開始 url=https://www.city.kawanishi.hyogo.jp/business/syokogyo/1019925/index.html
+2026-12-24 11:33:38,433 [INFO] scrapers.base: [川西市] 取得 6 件 (有効 6 件)
+2026-12-24 11:33:38,433 [INFO] __main__: [川西市] 取得 6 件 / 新規 0 件
+2026-12-24 11:33:38,434 [INFO] scrapers.base: [J-Net21] スクレイピング開始 url=https://j-net21.smrj.go.jp/snavi/support/
+2026-12-24 11:33:44,318 [INFO] scrapers.base: [J-Net21] 取得 0 件 (有効 0 件)
+2026-12-24 11:33:44,318 [INFO] __main__: [J-Net21] 取得 0 件 / 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__: 新規データなし。Excel は更新しません。
+2026-12-24 11:33:44,318 [INFO] __main__: === 終了 ===
+2026-12-24 11:33:44,318 [INFO] __main__:   大阪府: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   大阪市: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   堺市: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   東大阪市: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   吹田市: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   豊中市: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   池田市: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   箕面市: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   高槻市: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   茨木市: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   兵庫県: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   神戸市: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   姫路市: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   尼崎市: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   西宮市: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   川西市: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__:   J-Net21: 新規 0 件
+2026-12-24 11:33:44,318 [INFO] __main__: 合計新規: 0 件
